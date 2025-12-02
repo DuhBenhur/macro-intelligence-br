@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+plotly
+python-bcb
+xgboost
+scikit-learn
+torch
+openai
+jupyter
