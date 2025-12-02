@@ -54,4 +54,4 @@ O sistema não assume qual modelo é o melhor a priori. O script executa uma **B
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/macro-intelligence-br.git](https://github.com/seu-usuario/macro-intelligence-br.git)
+   git clone [https://github.com/DuhBenhur/macro-intelligence-br.git](https://github.com/DuhBenhur/macro-intelligence-br.git)
